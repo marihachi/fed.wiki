@@ -85,3 +85,4 @@ interface ServiceDescriptor {
 
 ## サーバーの識別・認証
 HTTP Signatureを使う？
+ホスト名をサーバーの認識に使用しない
